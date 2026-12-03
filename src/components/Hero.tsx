@@ -1,5 +1,5 @@
 import { ArrowDownRight, ArrowUpRight, BookOpen, Code2, Feather, MapPin } from 'lucide-react';
-import { BOOK, HERO_METRICS, PROFILE } from '../data/portfolio';
+import { BOOK, PROFILE } from '../data/portfolio';
 
 interface HeroProps {
   onOpenReader: () => void;
@@ -117,27 +117,6 @@ export function Hero({ onOpenReader }: HeroProps) {
               </div>
             </div>
           </div>
-        </div>
-
-        {/* Metrics Strip */}
-        <div className="mt-14 grid grid-cols-2 gap-4 border-t border-ink/10 pt-8 lg:grid-cols-4">
-          {HERO_METRICS.map((item) => (
-            <div
-              key={item.label}
-              className="rounded-xl border border-ink/10 bg-paper/85 p-4 transition-colors hover:border-ink/20"
-            >
-              <div
-                className={`font-display text-2xl font-semibold sm:text-3xl ${
-                  item.accent === 'pine' ? 'text-pine' : 'text-crimson'
-                }`}
-              >
-                {item.value}
-              </div>
-              <p className="mt-1 text-xs leading-relaxed text-stone sm:text-sm">
-                {item.label}
-              </p>
-            </div>
-          ))}
         </div>
       </div>
     </section>

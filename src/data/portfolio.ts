@@ -28,21 +28,12 @@ export const PROFILE = {
   location: 'Bengaluru, India',
   origin: 'IIIT Jabalpur · CSE ’26',
   email: 'shreylives007@gmail.com',
-  phone: '+91 9399531109',
-  phoneHref: 'tel:+919399531109',
   linkedin: 'https://www.linkedin.com/in/shrey-saxena-a5aaa926b/',
   github: 'https://github.com/shrey-007',
   headline: 'Building resilient systems by day. Writing human thrillers by night.',
   intro:
     'I am a Software Development Engineer at LetsTransport and a Computer Science graduate from IIIT Jabalpur. Outside production backends and AI automation pipelines, I write literary fiction—my debut medical thriller, Am I a Good Mother?, is set in the very city where I spent four years studying engineering.',
 };
-
-export const HERO_METRICS = [
-  { value: '66.7%', label: 'Messaging cost cut via WhatsApp API migration', accent: 'pine' as const },
-  { value: '48,000+', label: 'Words written in Am I a Good Mother?', accent: 'crimson' as const },
-  { value: '95%', label: 'Accuracy on ML movie recommendation engine', accent: 'pine' as const },
-  { value: '9.0+', label: 'GPA across two consecutive IIIT semesters', accent: 'crimson' as const },
-];
 
 export const EXPERIENCES: ExperienceItem[] = [
   {
@@ -202,7 +193,7 @@ export const BOOK = {
   genre: 'Literary Medical Thriller · Set in Central India',
   wordCount: '~48,000 words',
   setting: 'Jabalpur & Indore, Madhya Pradesh',
-  coverImage: '/images/am-i-a-good-mother-cover.png',
+  coverImage: '/images/am-i-a-good-mother-cover.jpg',
   hook: 'In Jabalpur, mothers touch her feet. In the operating theatre, her pulse never rises.',
   logline:
     'Some lives are saved on the table. Some truths arrive too late.',

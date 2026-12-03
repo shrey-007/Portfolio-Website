@@ -1,4 +1,4 @@
-import { ArrowUpRight, Check, Copy, Github, Linkedin, Mail, Phone } from 'lucide-react';
+import { ArrowUpRight, Check, Copy, Github, Linkedin, Mail } from 'lucide-react';
 import { useState } from 'react';
 import { PROFILE } from '../data/portfolio';
 
@@ -80,20 +80,6 @@ export function ContactSection() {
                   <div>
                     <p className="text-sm font-medium text-paper">GitHub</p>
                     <p className="font-mono text-xs text-paper/65">github.com/shrey-007</p>
-                  </div>
-                </div>
-                <ArrowUpRight className="h-4 w-4 text-paper/65" />
-              </a>
-
-              <a
-                href={PROFILE.phoneHref}
-                className="flex items-center justify-between rounded-xl border border-paper/15 bg-white/5 px-5 py-4 transition-colors hover:border-paper/35 hover:bg-white/10"
-              >
-                <div className="flex items-center gap-3">
-                  <Phone className="h-4 w-4 text-[#D8A89D]" />
-                  <div>
-                    <p className="text-sm font-medium text-paper">Phone</p>
-                    <p className="font-mono text-xs text-paper/65">{PROFILE.phone}</p>
                   </div>
                 </div>
                 <ArrowUpRight className="h-4 w-4 text-paper/65" />
